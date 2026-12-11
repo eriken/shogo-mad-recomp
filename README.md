@@ -6,6 +6,10 @@ full music and sound, and the original campaign from start to finish.
 
 You bring your own copy of the game (from GOG or Steam); this project gives it a new engine to run on.
 
+![Shogo running natively on a Mac: first-person view down a corridor, with the health, armor and ammunition HUD](docs/images/gameplay.webp)
+
+![The Shogo launcher: Play, Import from GOG, Import from Steam, Uninstall and Quit, beside the original box art](docs/images/launcher.webp)
+
 ## What you get
 
 - **The whole single-player campaign.** All the levels, cutscenes, briefings, weapons and
